@@ -1,0 +1,10 @@
+﻿,metric,value
+0,n_nodes,16
+1,n_edges,230
+2,density,0.9583333333333334
+3,avg_degree,28.75
+4,n_strongly_connected_components,1
+5,largest_scc_size,16
+6,diameter_largest_scc,2
+7,avg_clustering,0.3239554019513584
+8,top5_degree_centrality,"[('JP_N225', 2.0), ('KR_KOSPI', 2.0), ('HK_HSI', 2.0), ('TW_TAIEX', 2.0), ('IN_BSE', 2.0)]"
