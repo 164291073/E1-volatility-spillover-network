@@ -94,4 +94,4 @@ The main specification uses returns and therefore measures statistical return co
 
 ## Citation and versioning
 
-Before publication, create a tagged GitHub release and archive the same commit on Zenodo to obtain a DOI. Replace the repository placeholder in the manuscript's Data Availability statement with the final GitHub/Zenodo links.
+Before publication, create a tagged GitHub Release so that the exact code version used in the paper can be identified. Replace the repository placeholder in the manuscript's Data Availability statement with the final public GitHub link and release tag.
